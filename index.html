@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Climbing on Ancient Ground: a young-reader interactive journal of Blaxland, Wentworth and Lawson’s 1813 crossing of the Blue Mountains, based on Blaxland’s published journal.">
+  <title>Climbing on Ancient Ground – Blaxland’s Blue Mountains Journal</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/image-fit.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the story</a>
+
+  <div class="banner" role="note">
+    <p>This story is set on Dharug, Gundungurra and Wiradjuri Country. It names people who have died, and it talks about a journey that later opened the way for settlers to move west. Aboriginal and Torres Strait Islander readers may wish to take care. No photographs of deceased Aboriginal or Torres Strait Islander people are used, and no rock art is shown.</p>
+  </div>
+
+  <div class="topbar">
+    <nav>
+      <a href="https://robmac10.github.io/the-story-contents/book-one/">Book One timeline</a>
+      &nbsp;·&nbsp;
+      <a href="#contents">Contents</a>
+      &nbsp;·&nbsp;
+      <a href="#how">How to read this book</a>
+    </nav>
+    <div class="qrbox">
+      <img src="assets/climbing-on-ancient-ground-qr.png" width="72" height="72" alt="QR code for this app">
+      <span>Open this story on a phone. The code goes to this app, not to a case file.</span>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="map-panel" id="map-panel" hidden>
+      <h3>The route, day by day</h3>
+      <div class="map-wrap" aria-hidden="false">
+        <svg id="route-map" viewBox="0 0 800 430" role="img" aria-labelledby="map-title map-desc">
+          <title id="map-title">A simple map of the 1813 ridge route</title>
+          <desc id="map-desc">A picture map, not a survey. South Creek and the Nepean sit to the east. The party follows a ridge between the Grose River and the Western River, comes down at Mount York, and reaches a sugar-loaf hill later called Mount Blaxland, then turns for home.</desc>
+          <rect x="0" y="0" width="800" height="430" fill="#f6efe1"/>
+          <!-- grass country west -->
+          <rect x="20" y="40" width="210" height="340" fill="#dfe8c9" rx="8"/>
+          <!-- mountains -->
+          <rect x="220" y="36" width="400" height="348" fill="#e8dcc3" rx="8"/>
+          <!-- settled east -->
+          <rect x="610" y="40" width="170" height="340" fill="#efe6d0" rx="8"/>
+          <!-- rivers -->
+          <path d="M705 50 C700 140, 715 220, 700 300 C690 360, 710 400, 690 420" fill="none" stroke="#6a8aa0" stroke-width="8"/>
+          <path d="M250 50 C280 120, 300 180, 270 250 C250 310, 290 360, 260 420" fill="none" stroke="#8aa0a8" stroke-width="5"/>
+          <path d="M500 50 C470 140, 490 220, 450 300 C430 360, 460 400, 430 420" fill="none" stroke="#8aa0a8" stroke-width="5"/>
+          <!-- labels static -->
+          <text x="70" y="28" class="map-label on" style="opacity:1">West — grass country</text>
+          <text x="330" y="28" class="map-label on" style="opacity:1">The mountains</text>
+          <text x="630" y="28" class="map-label on" style="opacity:1">Towards Sydney</text>
+          <text x="718" y="200" fill="#3d4f5a" font-size="11" font-family="system-ui,sans-serif" transform="rotate(90 718 200)">Nepean River</text>
+          <text x="228" y="200" fill="#4a4f4a" font-size="11" font-family="system-ui,sans-serif">Grose River</text>
+          <text x="452" y="200" fill="#4a4f4a" font-size="11" font-family="system-ui,sans-serif">Western River</text>
+          <!-- go path: east farm -> ford -> ridge -> york -> hill -->
+          <path id="route-go" d="M740 250 L700 250 L660 240 L620 230 L560 220 L500 200 L450 190 L400 200 L360 210 L320 200 L280 210 L250 230 L200 220 L160 200 L130 180"/>
+          <path id="route-back" d="M130 180 L160 200 L200 220 L250 230 L280 210 L320 200 L360 210 L400 200 L450 190 L500 200 L560 220 L620 230 L660 240 L700 250 L740 250"/>
+          <circle id="dot-farm" class="map-dot" cx="740" cy="250" r="6"/>
+          <circle id="dot-ford" class="map-dot" cx="700" cy="250" r="6"/>
+          <circle id="dot-ridge" class="map-dot" cx="500" cy="200" r="6"/>
+          <circle id="dot-york" class="map-dot" cx="250" cy="230" r="6"/>
+          <circle id="dot-hill" class="map-dot" cx="130" cy="180" r="6"/>
+          <text id="lab-farm" class="map-label" x="700" y="276">South Creek</text>
+          <text id="lab-ford" class="map-label" x="615" y="268">Emu Island ford</text>
+          <text id="lab-ridge" class="map-label" x="455" y="188">The ridge</text>
+          <text id="lab-york" class="map-label" x="255" y="248">Mount York</text>
+          <text id="lab-hill" class="map-label" x="20" y="170">Sugar-loaf hill</text>
+        </svg>
+      </div>
+      <p class="map-caption">A simple picture of the route described in the journal, not a survey plan. The ridge they followed lies between the Grose River and the Western River (later called the Coxs). Mount York and the sugar-loaf hill (later called Mount Blaxland) are later names.</p>
+    </div>
+
+    <main id="main" tabindex="-1"></main>
+  </div>
+
+  <footer class="site">
+    <p>Reopen the Record · Australian Histories · Climbing on Ancient Ground — Blaxland’s Blue Mountains Journal. A story based on a public-domain journal, for family and classroom reading. <a href="#sources">Sources</a>.</p>
+  </footer>
+
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Magnified image">
+    <button type="button" class="lightbox-close" aria-label="Close the magnified image">&times;</button>
+    <div class="lightbox-stage"><img alt=""></div>
+  </div>
+
+  <div id="word-pop" class="word-pop" hidden role="dialog" aria-modal="true" aria-labelledby="word-title">
+    <div class="card">
+      <h3 id="word-title"></h3>
+      <p id="word-body"></p>
+      <button type="button" class="close">Close</button>
+    </div>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
