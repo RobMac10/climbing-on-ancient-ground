@@ -233,7 +233,6 @@
     html:
       "<div class='story'>" +
       "<p>We leave the sugar-loaf hill behind us and walk farther into the west. In a short time the last of the provisions are gone, and the party is too unwell to keep going. We have no marked track ahead of us, only the hope of grass.</p>" +
-      "<p>We never reach the place that will later be called Bathurst, and we are in no state to mark a clear road home.</p>" +
       "</div>",
     retry: "hill"
   });
