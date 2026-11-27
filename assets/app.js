@@ -51,6 +51,7 @@
     ending: true,
     kicker: "An early end",
     title: "Stopped in the valleys",
+    image: "terry",
     html:
       "<div class='story'>" +
       "<p>They took the horses down into a deep gully. The rock walls rose around them. There was no safe way up the other side with the loads, and they could not find a path through.</p>" +
@@ -80,6 +81,7 @@
     ending: true,
     kicker: "An early end",
     title: "The side ways end in a drop",
+    image: "guerard",
     html:
       "<div class='story'>" +
       "<p>They tried one side way after another. Each one looked as if it might go through, then dropped away into a rocky precipice. The horses could not go down, and they would not leave them. They could not find a way west that the loads could follow.</p>" +
@@ -108,6 +110,7 @@
     ending: true,
     kicker: "An early end",
     title: "The party will go no farther",
+    image: "martens",
     html:
       "<div class='story'>" +
       "<p>They did not press the men to go on. In the morning they took the marked track back towards the forest land and the river. The horses still had loads, and they still had provisions, but they had not found a way across.</p>" +
@@ -148,6 +151,7 @@
     ending: true,
     kicker: "An early end",
     title: "No way down the rock",
+    image: "mitchell",
     html:
       "<div class='story'>" +
       "<p>They went back to the edge again and again. The precipice was too high, and there was no pass wide enough for the horses. One more try cost them time and strength, and they still could not get down.</p>" +
@@ -185,6 +189,7 @@
     ending: true,
     kicker: "An early end",
     title: "The steep rock is too much for the loads",
+    image: "purcell",
     html:
       "<div class='story'>" +
       "<p>They tried to take the horses down the steepest part still carrying their packs. The footing went from under them. A load slipped, and they spent the morning saving the animals and gathering what they could. Too many of the provisions were spoiled or lost.</p>" +
@@ -225,6 +230,7 @@
     ending: true,
     kicker: "An early end",
     title: "Too little food to go on",
+    image: "lycett",
     html:
       "<div class='story'>" +
       "<p>They left the sugar-loaf hill behind them and walked farther into the west. In a short time the last of the provisions were gone, and the party was too unwell to keep going. They had no marked track ahead of them, and they were hoping the grass country would feed them.</p>" +
@@ -257,7 +263,7 @@
       "<a class='next' href='https://robmac10.github.io/the-story-contents/book-one/'>Book One timeline</a>" +
       "</p>",
     safety: "This story is set on Dharug, Gundungurra and Wiradjuri Country. It names people who have died, and it talks about a journey that later opened the way for settlers to move west. Aboriginal and Torres Strait Islander readers may wish to take care. No photographs of deceased Aboriginal or Torres Strait Islander people are used, and no rock art is shown.",
-    credit: "Picture: George William Evans, <i>A View near Grose Head, New South Wales</i>, 1809. State Library of New South Wales. Public domain.",
+    credit: "Pictures: George William Evans, <i>A View near Grose Head, New South Wales</i>, 1809, State Library of New South Wales; Frederick Charles Terry, <i>Waterfall on the road to Bathurst</i>, 20 October 1851, State Library of New South Wales; Eugene von Guérard, <i>Govett’s Leap and Grose River Valley, Blue Mountains, New South Wales</i>, 1873, National Gallery of Australia; Conrad Martens, <i>Mount King George from the Bathurst Road</i>, 1848, State Library of New South Wales; Sir Thomas Mitchell, Mitchell’s Causeway at Victoria Pass, c. 1832–1855, State Library of New South Wales; Edward Purcell after John William Lewin, <i>Part of Cox’s Pass, New South Wales</i>, 1821, State Library of New South Wales; Joseph Lycett, <i>View upon the Nepean River, at the Cow Pastures, New South Wales</i>, 1825, State Library of Victoria. All public domain.",
     next: { to: "cover", label: "Return to the beginning" }
   });
 
@@ -266,6 +272,36 @@
       src: "assets/images/evans-grose-head.jpg",
       alt: "A watercolour view of a rushing river under sandstone cliffs and forested slopes, near Grose Head, painted in 1809.",
       credit: "George William Evans, <i>A View near Grose Head, New South Wales</i>, 1809. State Library of New South Wales. Public domain."
+    },
+    terry: {
+      src: "assets/images/terry-waterfall-bathurst-road.jpg",
+      alt: "A watercolour of a deep, forested valley between sandstone cliffs, with two men moving a rock at the edge.",
+      credit: "Frederick Charles Terry, <i>Waterfall on the road to Bathurst</i>, 20 October 1851. State Library of New South Wales. Public domain."
+    },
+    guerard: {
+      src: "assets/images/guerard-govetts-leap.jpg",
+      alt: "An oil painting of a wide river valley between high sandstone cliffs, with a waterfall falling from the right-hand cliff.",
+      credit: "Eugene von Guérard, <i>Govett’s Leap and Grose River Valley, Blue Mountains, New South Wales</i>, 1873. National Gallery of Australia. Public domain."
+    },
+    martens: {
+      src: "assets/images/martens-mount-king-george.jpg",
+      alt: "An oil painting of horsemen on a forest track, with a distant mountain seen through the trees.",
+      credit: "Conrad Martens, <i>Mount King George from the Bathurst Road</i>, 1848. State Library of New South Wales. Public domain."
+    },
+    mitchell: {
+      src: "assets/images/mitchell-victoria-pass.jpg",
+      alt: "A watercolour of a road running beside a high pale cliff, with a drop to a valley on the other side.",
+      credit: "Sir Thomas Mitchell, Mitchell’s Causeway at Victoria Pass, c. 1832–1855. State Library of New South Wales. Public domain."
+    },
+    purcell: {
+      src: "assets/images/purcell-coxs-pass.jpg",
+      alt: "A lithograph of a narrow, steep pass between high rock walls, with a loaded cart coming through.",
+      credit: "Edward Purcell after John William Lewin, <i>Part of Cox’s Pass, New South Wales</i>, 1821. State Library of New South Wales. Public domain."
+    },
+    lycett: {
+      src: "assets/images/lycett-nepean.jpg",
+      alt: "A hand-coloured view of a river winding through forest, with men resting by a campfire in the foreground.",
+      credit: "Joseph Lycett, <i>View upon the Nepean River, at the Cow Pastures, New South Wales</i>, 1825. State Library of Victoria. Public domain."
     }
   };
 
